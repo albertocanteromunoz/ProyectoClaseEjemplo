@@ -43,13 +43,9 @@ app.use(session({
  */
 
 // Expone la sesión a las plantillas para mostrar login o logout
-app.use(function (req, res, next) {
-  res.locals.session = req.session;
-  next();
-});
-
 // Expone las categorías disponibles a todas las plantillas (útil para el nav del header)
 app.use(function (req, res, next) {
+  res.locals.session = req.session;
   res.locals.categories = data.getCategories();
   next();
 });

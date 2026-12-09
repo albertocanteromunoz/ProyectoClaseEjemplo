@@ -48,7 +48,15 @@
                         <td><%= game.id %></td>
                         <td><%= game.title %></td>
                         <td><%= game.categoria %></td>
-                        <td><a href="#" class="enlace-imagen"><img src="<%= game.image %>" height="50" alt="<%= game.alt %>" data-src="<%= game.image %>"></a></td>
+                        <td>
+                            <a href="#" class="enlace-imagen">
+                                <img src="<%= game.image %>" 
+                                height="50" 
+                                alt="<%= game.alt %>" 
+                                data-src="<%= game.image %>"
+                                alt="<%= game.alt %>">
+                            </a>
+                        </td>
                         <td class="acciones">
                             <a class="enlace-borrar" href="/juegos/<%= game.id %>/borrar">Borrar</a>
                             <form action="/juegos/borrar" method="POST">
